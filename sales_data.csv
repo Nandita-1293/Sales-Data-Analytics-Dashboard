@@ -1,0 +1,11 @@
+Order_ID,Date,Customer_Name,Product,Category,City,Quantity,Price,Profit
+1001,2026-01-05,Rahul,Laptop,Electronics,Delhi,2,55000,10000
+1002,2026-01-06,Priya,Mobile,Electronics,Mumbai,3,20000,5000
+1003,2026-01-07,Amit,Headphones,Accessories,Lucknow,5,2000,1500
+1004,2026-01-08,Neha,Keyboard,Accessories,Delhi,4,1500,800
+1005,2026-01-09,Rohit,Monitor,Electronics,Pune,2,12000,2500
+1006,2026-01-10,Anjali,Mouse,Accessories,Jaipur,6,800,600
+1007,2026-01-11,Karan,Tablet,Electronics,Noida,2,30000,6000
+1008,2026-01-12,Simran,Printer,Electronics,Patna,1,15000,3000
+1009,2026-01-13,Akash,Speaker,Accessories,Delhi,3,3500,900
+1010,2026-01-14,Pooja,Camera,Electronics,Mumbai,1,45000,7000
